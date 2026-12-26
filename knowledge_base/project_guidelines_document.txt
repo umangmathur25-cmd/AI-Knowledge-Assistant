@@ -1,0 +1,29 @@
+ENGINEERING & PROJECT GUIDELINES
+Version: 2.1
+Department: Product & Engineering
+
+1. Version Control and Git Workflow
+All code must be stored in the central Git repository. Direct pushes to the `main` or `production` branches are strictly prohibited.
+- Branch Naming: Use prefixes such as `feature/`, `bugfix/`, or `hotfix/` followed by the ticket ID (e.g., `feature/AI-104-search-routing`).
+- Pull Requests (PRs): Every PR must include a clear description, unit test results, and at least one approval from a senior team member before merging.
+
+2. Coding Standards (Python)
+- Follow PEP 8 style guidelines for indentation, naming conventions (snake_case for functions/variables, PascalCase for classes), and line length (max 88-100 characters).
+- Documentation: All public functions and modules must include docstrings explaining parameters, return values, and exceptions raised.
+- Secrets Management: Never hardcode API keys, database passwords, or access tokens in source code. Always load sensitive values using environment variables (`.env` files added to `.gitignore`).
+
+3. Issue Tracking and Sprint Ceremonies
+We operate on 2-week Agile sprints.
+- Daily Standup: Held every weekday at 10:00 AM (15 minutes maximum). Share what you completed yesterday, your plan for today, and any blockers.
+- Sprint Planning: Occurs on the first Monday of the sprint at 11:00 AM.
+- Sprint Retrospective: Held on the last Friday of the sprint at 3:00 PM to discuss process improvements.
+
+4. Release and Deployment Process
+Deployments to staging happen automatically when changes are merged into the `develop` branch. Production releases occur every Thursday between 2:00 PM and 4:00 PM. Emergency hotfixes require approval from the Engineering Manager.
+
+5. Documentation Requirements
+Every project repository must contain an up-to-date `README.md` covering:
+- Project overview and architecture
+- Local setup and installation instructions
+- How to run tests and start the application
+- Required environment variables

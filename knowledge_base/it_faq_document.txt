@@ -1,0 +1,18 @@
+NOVATECH SOLUTIONS - IT FREQUENTLY ASKED QUESTIONS (Fictional)
+
+1. Passwords and Accounts
+- Password Reset: To reset your password, open the self-service portal and choose "Forgot Password". The link expires after 15 minutes.
+- Password Rules: Passwords must have at least 12 characters and be changed every 180 days.
+- Account Lockout: An account is locked for 30 minutes after 5 failed login attempts.
+
+2. VPN and Network
+- VPN Access: Connect to the company VPN before opening internal systems from outside the office.
+- Office Wi-Fi: Employees use the NovaTech-Staff network. Visitors use NovaTech-Guest.
+
+3. Hardware and Software
+- Laptop Problems: Raise a ticket in the IT helpdesk portal. Standard response time is 1 business day.
+- Software Installation: New software requires an approved IT helpdesk ticket.
+
+4. Security
+- Phishing: Do not click suspicious links. Report the email to the IT security team.
+- Lost Device: Report a lost or stolen laptop to IT within 1 hour.

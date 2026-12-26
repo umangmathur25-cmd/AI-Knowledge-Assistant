@@ -1,0 +1,27 @@
+COMPANY HR POLICY AND EMPLOYEE HANDBOOK
+Effective Date: January 1, 2026
+Company Name: NovaTech Solutions (Fictional)
+
+1. Leave Policy
+All full-time employees are entitled to 24 days of paid Annual Leave per calendar year, accrued monthly at 2 days per month.
+- Sick Leave: Employees receive 10 paid sick leave days annually. A medical certificate is required for absences exceeding 3 consecutive working days.
+- Casual Leave: Up to 6 days per year for urgent personal matters.
+- Carry Forward: A maximum of 10 unused Annual Leave days can be carried forward to the next calendar year.
+- Leave Approval: Requests for leaves longer than 3 days must be submitted in the HR portal at least 2 weeks in advance for manager approval.
+
+2. Working Hours and Remote Work Policy
+Standard working hours are Monday through Friday, 9:00 AM to 5:30 PM, including a 30-minute lunch break.
+- Hybrid Model: Employees are expected to work from the office at least 3 days a week (Tuesday, Wednesday, Thursday). Mondays and Fridays may be worked remotely with manager coordination.
+- Flexible Hours: Core collaboration hours are 10:30 AM to 3:30 PM. Employees may adjust their start and end times outside core hours.
+
+3. Code of Conduct and Workplace Ethics
+NovaTech Solutions maintains a zero-tolerance policy toward harassment, discrimination, or bullying of any kind. Employees are expected to treat colleagues, clients, and partners with respect and professionalism.
+- Confidentiality: Employees must not share proprietary source code, client data, or internal financial documents outside authorized channels.
+
+4. Performance Reviews and Learning Budget
+Performance evaluations are conducted twice a year in June and December.
+- Learning & Development: Every full-time employee receives an annual stipend of $1,000 for online courses, certifications, books, or industry conferences relevant to their role.
+
+5. Employee Benefits
+- Health Insurance: Comprehensive medical, dental, and vision coverage is provided for employees and up to two dependents starting on day one.
+- Internet Reimbursement: Remote/hybrid employees may claim up to $40 per month for home broadband expenses.
