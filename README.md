@@ -35,7 +35,7 @@ from google.colab import userdata
 os.environ["GEMINI_API_KEY"] = userdata.get("GEMINI_API_KEY")
 
 with open("config.json", "w") as f:
-    json.dump({"model": "gemini-3.8-flash"}, f)
+    json.dump({"model": "gemini-3.5-flash-lite"}, f)
 ```
 ```
 !python main.py
