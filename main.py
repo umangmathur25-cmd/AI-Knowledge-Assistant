@@ -41,7 +41,7 @@ STOP_WORDS = {
     "me", "we", "our", "you", "your", "it", "of", "to", "in", "on", "for",
     "and", "or", "can", "could", "what", "when", "where", "which", "who",
     "how", "many", "much", "there", "get", "with", "about", "tell", "please",
-    "any", "have", "has", "will", "should", "company", "policy", "from", "take", "need",
+    "any", "have", "has", "will", "should", "company", "policy", "from", "take", "need", "provide",
 }
 
 
@@ -129,7 +129,7 @@ def normalize_question(question):
 def extract_keywords(text):
     """Return the set of meaningful words, with simple plural removal."""
     keywords = set()
-    for word in re.findall(r"[a-z0-9]+", text.lower()):
+    for word in re.findall(r"[a-z0-9]+", text.lower().replace("wi-fi", "wifi")):
         if word in STOP_WORDS:
             continue
         if len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
